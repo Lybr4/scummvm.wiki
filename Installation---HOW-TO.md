@@ -1,6 +1,6 @@
 Required:
-1. Windows 10 and the latest Windows 10 SDK
-1. Visual Studio 2015
+* 1. Windows 10 and the latest Windows 10 SDK
+* 2. Visual Studio 2015
 
 Installation:
 1. Checkout the sources
