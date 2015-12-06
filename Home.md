@@ -6,6 +6,12 @@ This is an early port of [ScummVM](http://www.scummvm.org/) for Windows 10 / Win
 * Lumia 920 using Win10 Mobile Build 10.0.10586.11
 * Surface Pro 4 using Win10 Build 10.0.10586.17
 
+## TODOs
+* provide a proper documentation (this page)
+* cleaning up code and project files
+* test and fix bugs
+* implement missing features and game support
+* merge into main repository (long term)
 ## Built-In Features
 
 ### Engines:
@@ -31,10 +37,3 @@ This is an early port of [ScummVM](http://www.scummvm.org/) for Windows 10 / Win
 * ZLIB
 * FREETYPE
 * PNG
-
-## TODOs
-* provide a proper documentation (this page)
-* cleaning up code and project files
-* test and fix bugs
-* implement missing features and game support
-* merge into main repository (long term)
